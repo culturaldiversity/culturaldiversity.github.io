@@ -1,0 +1,117 @@
+@font-face {
+  font-family: BoycottRegular;
+  src: url(BOYCOTT_-webfont.eot);
+  src: url(BOYCOTT_-webfont.eot?#iefix) format("embedded-opentype"),
+       url(BOYCOTT_-webfont.woff) format("woff"),
+       url(BOYCOTT_-webfont.ttf) format("truetype"),
+       url(BOYCOTT_-webfont.svg#BoycottRegular) format("svg");
+  font-weight: normal;
+  font-style: normal;}
+
+* {
+  border: 0;
+  margin: 0;
+  padding: 0;}
+
+body {
+  background-image: url(background.jpg);
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-attachment: fixed;
+  background-size: cover;
+  font-family: sans-serif;
+}
+
+h1 {
+  border-bottom: 5px solid rgba(0,0,0,0.8);
+  border-left: 5px solid rgba(0,0,0,0.8);
+  color: rgba(0,0,0,0.8);
+  font-family: 'Marcellus', serif;
+  font-size: 32pt;
+  font-weight: normal;
+  margin: 10px 0px 0px 0px;
+  padding: 10px 0px 0px 10px;
+}
+
+h2, h3 {
+  margin-top: 1em;
+}
+
+a {
+  color: gold;
+  text-decoration: none;
+}
+
+a:hover {
+  color: brown;
+}
+
+#container {
+  width: 80%; /* 980px; */
+  margin: 0 auto 0 auto; /* marin-left: auto; margin-right: auto; */
+}
+
+nav li {
+  background-color: rgba(0,0,0,0.8);
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.4);
+  color: white;
+  display: block;
+  float: left;
+  font-family: 'Marcellus', serif;
+  margin-right: 1em;
+  margin-top: 1em;
+  min-width: 5em;
+  padding: 5px;
+  text-align: center;
+}
+
+nav ul {
+  list-style-type: none;
+}
+
+main {
+  float: left;
+  color: black;
+  font-family: 'Marcellus', serif;
+  margin-top: 1em;
+  min-height: 10em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+  padding-left: 2em;
+  padding-right: 2em;
+  width: 100%;
+}
+
+main a {
+  color: brown;
+}
+
+main table {
+  background-color: rgba(245,245,245,0.9);
+  padding: 1em;
+}
+
+footer {
+  background-color: rgba(0,0,0,0.8);
+  clear: both;
+  color: white;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  font-family: 'Marcellus', serif;
+  font-size: small;
+  padding: 5px;
+}
+
+td {
+  padding: 10px 10px 10px 10px;
+}
+
+blockquote {
+  display: block;
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+  margin-left: 40px;
+  margin-right: 40px;
+}
