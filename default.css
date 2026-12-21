@@ -36,6 +36,7 @@ h2, h3 {
 }
 
 h2.first {
+  margin-top: 0rem;
   margin-bottom: 1rem;
   font-family: 'Marcellus SC', serif;
 }
