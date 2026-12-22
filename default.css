@@ -90,9 +90,9 @@ main {
   float: left;
   color: black;
   font-size: large;
-  margin-top: 1em;
-  min-height: 10em;
-  padding: 2em;
+  margin-top: 1%;
+  min-width: 90%;
+  padding: 5%;
 }
 
 footer {
