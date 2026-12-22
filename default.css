@@ -104,6 +104,7 @@ main {
   float: left;
   color: black;
   font-size: large;
+  hyphens: auto;
   margin-top: 2%;
   min-width: 90%;
   padding: 5%;
