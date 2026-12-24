@@ -7,9 +7,9 @@
 
 body {
   background-image: url(background.jpg);
-  background-repeat: no-repeat;
+  background-repeat: repeat-y;
   background-attachment: fixed;
-  background-position: contain;
+  background-position: center;
   background-size: cover;
 }
 
