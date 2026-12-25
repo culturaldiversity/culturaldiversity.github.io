@@ -7,10 +7,10 @@
 
 body {
   background-image: url(background.jpg);
-  background-repeat: repeat-y;
+  background-repeat: no-repeat;
   background-attachment: fixed;
-  background-position: center;
-  background-size: 100% 100%;
+  background-position: center top;
+  background-size: cover;
 }
 
 h1 {
@@ -139,5 +139,4 @@ img.generated {
   margin-top: 1rem;
   margin-left: auto;
   margin-right: auto;
-  width:50%;
 }
