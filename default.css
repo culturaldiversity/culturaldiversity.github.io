@@ -15,44 +15,43 @@ body {
 
 h1 {
   color: rgb(253, 254, 240);
+  padding: 10px 0px 0px 0px;
   font-family: 'Marcellus SC', serif;
   font-size: 3rem;
-  padding: 10px 0px 0px 0px;
   text-align: center;
 }
 
 #subtitle {
   border-bottom: 4px solid rgb(253, 254, 240);
+  margin: 0;
+  padding: 0px 0px 10px 0px;
   color: rgb(253, 254, 240);
   font-family: 'Marcellus SC', serif;
   font-size: 2rem;
-  padding: 0px 0px 10px 0px;
   text-align: center;
 }
 
 h2 {
   margin-top: 2rem;
-  margin-bottom: 0rem;
+  margin-bottom: 0;
   font-family: 'Marcellus SC', serif;
   text-align: center;
 }
 
 h2.first {
-  margin-top: 0rem;
-  margin-bottom: 0rem;
+  margin: 0;
   font-family: 'Marcellus SC', serif;
   text-align: center;
 }
 
 h3 {
   margin-top: 2rem;
-  margin-bottom: 0rem;
+  margin-bottom: 0;
   font-family: 'Marcellus SC', serif;
 }
 
 h3.first {
-  margin-top: 0rem;
-  margin-bottom: 0rem;
+  margin: 0;
   font-family: 'Marcellus SC', serif;
 }
 
